@@ -3576,7 +3576,7 @@ varuint-bitcoin@1.0.4:
 
 "verus-typescript-primitives@git+https://github.com/VerusCoin/verus-typescript-primitives.git":
   version "1.0.0"
-  resolved "git+https://github.com/VerusCoin/verus-typescript-primitives.git#d5e3068021cfa83e3aae489403f4d63aad0c1a6c"
+  resolved "git+https://github.com/VerusCoin/verus-typescript-primitives.git#a89f59a21f4735a9014a7a3a6c64b5d509b0d096"
   dependencies:
     base64url "3.0.1"
     bech32 "2.0.0"
